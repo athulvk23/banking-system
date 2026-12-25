@@ -18,8 +18,8 @@ class BankingApp(tk.Tk):
     def __init__(self):
         super().__init__()
         self.title("Banking System")
-        self.geometry("820x620")
-        self.minsize(720, 540)
+        self.geometry("1080x640")
+        self.minsize(1060, 540)
         self.user_id = None
         self.page = None
         init_db()
