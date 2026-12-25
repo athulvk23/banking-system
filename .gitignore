@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.env
+*.db
+banking_log.txt
+transactions*.csv
+transactions*.pdf
+users_export.csv
+filtered_export.csv
